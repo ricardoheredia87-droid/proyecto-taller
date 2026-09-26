@@ -37,13 +37,14 @@ const NavBar = () => {
         </Link>
         <a
           className="py-2 px-4 rounded-3xl bg-blue-900 text-white cursor-pointer"
-          href="https://wa.me/+5493815512010"
+          href="https://wa.me/5493815512010"
           target="_blank"
           rel="noopener noreferrer"
         >
           Agregar cita
         </a>
       </div>
+
       <button onClick={toggleMenu} className=" md:hidden cursor-pointer">
         {menuAbierto ? <X /> : <Menu />}
       </button>
@@ -66,14 +67,15 @@ const NavBar = () => {
           </Link>
 
           <a
-            href="https://wa.me/+5493815512010"
-            target="_blank"
-            rel="noopener noreferrer"
+           href="https://wa.me/5493815512010"
+          target="_blank"
+          rel="noopener noreferrer"
             onClick={toggleMenu}
             className="py-2 px-8 rounded-3xl bg-blue-700 text-white cursor-pointer mt-2"
           >
             Agregar
           </a>
+          
         </div>
       )}
     </div>

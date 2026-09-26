@@ -1,13 +1,16 @@
-import Logo from "../../public/screen.png";
-
+{/*import Logo from "../../public/screen.png";*/}
+import Logo from "../assets/taller1.jpeg";
 export const Homepage = () => {
   return (
     <div className="relative w-full min-h-screen overflow-hidden shadow-2xl">
-      <img
+     {/* <img
         src={Logo}
         alt="Servicio Automotor"
         className="w-full h-full object-cover absolute inset-0"
-      />
+      />*/}
+      <img src={Logo} 
+         alt="taller" 
+         />
       <div className="absolute inset-0 bg-black/60 flex flex-col justify-center items-start p-8 md:p-16 text-white gap-6">
         <h1 className="text-3xl md:text-5xl font-bold">
           Lo que tu vehículo merece.

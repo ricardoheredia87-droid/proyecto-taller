@@ -50,7 +50,7 @@ export const Footer = () => {
               </li>
               <li>
                 <a
-                  href="https://wa.me/+54 9 3815512010"
+                  href="https://wa.me/+5493815512010"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center space-x-2 hover:text-yellow-400"

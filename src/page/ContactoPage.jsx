@@ -1,5 +1,5 @@
 import { MapPin, Clock, Phone } from "lucide-react";
-
+import Logo from "../assets/screen.png";
 export const ContactoPage = () => {
   return (
     <div className="w-full p-6 bg-stone-900 text-white">
@@ -12,6 +12,11 @@ export const ContactoPage = () => {
                 Estamos listos para atender tu vehículo y brindarte el mejor
                 servicio.
               </p>
+               <img
+                        src={Logo}
+                        alt="Vista previa de servicios"
+                        className="w-full h-auto object-contain rounded-xl"
+                      />
             </div>
 
             <aside className="flex flex-col gap-4 pt-6 border-t border-stone-800">

@@ -1,5 +1,5 @@
-import Logo from "../assets/screen.png";
-
+{/*import Logo from "../assets/screen.png";*/}
+import Logo from "../assets/servicio.jpeg";
 export const ServicioPage = () => {
   return (
     <div className="flex flex-col items-center justify-between min-h-screen p-8 text-white bg-slate-950">
@@ -66,12 +66,20 @@ export const ServicioPage = () => {
         </div>
       </div>
 
+<div className="w-full sm:w-[calc(50%-0.5rem)] md:w-[calc(33.333%-0.7rem)] bg-slate-800/40 border border-slate-800 p-6 rounded-2xl flex flex-col gap-3 text-left transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-500/10 cursor-pointer ">
+          <span className="text-blue-500 text-2xl">❄️</span>
+          <h3 className="font-bold text-base">Aire acondicionado automotriz</h3>
+          <p className="text-sm text-gray-400 leading-relaxed">
+            Carda de gas refrigerante, deteccionde fuga, mantenimiento preventivo y limpieza de evaporador.
+          </p>
+        </div>
+      
       <div className="w-full max-w-md flex justify-center">
-        <img
-          src={Logo}
-          alt="Vista previa de servicios"
-          className="w-full h-auto object-contain rounded-xl"
-        />
+       
+        <img src={Logo}
+         alt="servicio"
+          className="w-full h-auto object-contain rounded-xl" 
+          /> 
       </div>
     </div>
   );

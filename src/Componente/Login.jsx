@@ -1,29 +1,21 @@
-import { useState, useEffect } from "react";  
+import { useState, useEffect } from "react";
 import { MessageSquarePlus, Star } from "lucide-react";
 
 export const Login = () => {
-
   const [resenas, setResenas] = useState(() => {
     const guardadas = localStorage.getItem("resenas_taller");
-    return guardadas
-      ? JSON.parse(guardadas)
-      : [
-          
-        ];
+    return guardadas ? JSON.parse(guardadas) : [];
   });
-  
-  
+
   const [nombre, setNombre] = useState("");
   const [comentario, setComentario] = useState("");
-  const [estrellas, setEstrellas] = useState(5);
+  const [estrellas, setEstrellas] = useState(0);
   const [mostrarFormulario, setMostrarFormulario] = useState(false);
 
- 
   useEffect(() => {
     localStorage.getItem("resenas_taller");
     localStorage.setItem("resenas_taller", JSON.stringify(resenas));
   }, [resenas]);
-
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -39,13 +31,12 @@ export const Login = () => {
     setResenas([nuevaResena, ...resenas]);
     setNombre("");
     setComentario("");
-    setEstrellas(5);
+    setEstrellas(0);
     setMostrarFormulario(false);
   };
 
   return (
     <div className="w-full min-h-screen bg-slate-900 border-b border-slate-900 p-6 flex flex-col gap-8 justify-center items-center">
-  
       <div className="w-full max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-10 border border-slate-900 p-6 rounded-2xl bg-amber-300">
         <div className="text-left flex flex-col gap-12 max-w-xl">
           <h2 className="font-bold text-black text-3xl sm:text-4xl">
@@ -77,16 +68,14 @@ export const Login = () => {
           <MessageSquarePlus className="w-5 h-5" />
           {mostrarFormulario ? "Cancelar" : "Dejar una reseña"}
         </button>
-      </div>
+       </div>
 
       {mostrarFormulario && (
         <form
           onSubmit={handleSubmit}
           className="w-full max-w-6xl bg-slate-800 border border-slate-700 p-6 rounded-2xl flex flex-col gap-4 text-white text-left"
         >
-          <h3 className="text-xl font-bold text-amber-400">
-            Escribir opinión
-          </h3>
+          <h3 className="text-xl font-bold text-amber-400">Escribir opinión</h3>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <input
@@ -98,26 +87,26 @@ export const Login = () => {
             />
 
             <div className="flex items-center gap-2">
-            <span className="text-sm text-gray-300">Calificación:</span>
-            <div className="flex gap-1">
-              {[1, 2, 3, 4, 5].map((num) => (
-                <button
-                  type="button"
-                  key={num}
-                  onClick={() => setEstrellas(num)}
-                  className="p-1 cursor-pointer focus:outline-none transition-transform hover:scale-110"
-                >
-                  <Star
-                    className={`w-6 h-6 ${
-                      num <= estrellas
-                        ? "text-amber-400 fill-amber-400"
-                        : "text-slate-600"
-                    }`}
-                  />
-                </button>
-              ))}
+              <span className="text-sm text-gray-300">Calificación:</span>
+              <div className="flex gap-1">
+                {[1, 2, 3, 4, 5].map((num) => (
+                  <button
+                    type="button"
+                    key={num}
+                    onClick={() => setEstrellas(num)}
+                    className="p-1 cursor-pointer focus:outline-none transition-transform hover:scale-110"
+                  >
+                    <Star
+                      className={`w-6 h-6 ${
+                        num <= estrellas
+                          ? "text-amber-400 fill-amber-400"
+                          : "text-slate-600"
+                      }`}
+                    />
+                  </button>
+                ))}
+              </div>
             </div>
-          </div>
           </div>
 
           <textarea
@@ -133,12 +122,11 @@ export const Login = () => {
             type="submit"
             className="bg-amber-400 hover:bg-amber-500 text-black font-bold py-3 rounded-xl transition-colors text-base cursor-pointer"
           >
-          Publicar reseña
+            Publicar reseña
           </button>
         </form>
       )}
 
-     
       <div className="w-full max-w-6xl flex flex-wrap gap-4 justify-center">
         {resenas.map((item) => (
           <div
