@@ -1,4 +1,3 @@
-{/*import Logo from "../../public/screen.png";*/}
 import Logo from "../assets/taller1.jpeg";
 export const Homepage = () => {
   return (

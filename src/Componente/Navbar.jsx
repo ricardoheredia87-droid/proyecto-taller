@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Logo from "../../public/logoMAS.png";
+import Logo from "../assets/logoMAS.png";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -20,7 +20,7 @@ const NavBar = () => {
         />
       </Link>
       <div className="hidden md:flex items-center gap-10 xl:gap-12 font-medium">
-        <Link to="/" className="cuersor/pointer">
+        <Link to="/" className="cursor-pointer">
           Inicio
         </Link>
         <Link to="/Servicio" className="cursor-pointer">

@@ -1,4 +1,3 @@
-{/*import Logo from "../assets/screen.png";*/}
 import Logo from "../assets/servicio.jpeg";
 export const ServicioPage = () => {
   return (
