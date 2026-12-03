@@ -29,7 +29,7 @@ const NavBar = () => {
         <Link to="/promociones" className="cursor-pointer">
           Promociones
         </Link>
-        <Link to="/abaut" className="cursor-pointer">
+        <Link to="/proceso" className="cursor-pointer">
           Proceso
         </Link>
         <Link to="/Contacto" className="cursor-pointer">
@@ -59,7 +59,7 @@ const NavBar = () => {
           <Link to="/promociones" onClick={toggleMenu} className="cursor-pointer">
             Promociones
           </Link>
-          <Link to="/abaut" onClick={toggleMenu} className="cursor-pointer">
+          <Link to="/proceso" onClick={toggleMenu} className="cursor-pointer">
             Proceso
           </Link>
           <Link to="/Contacto" onClick={toggleMenu} className="cursor-pointer">

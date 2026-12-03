@@ -4,7 +4,7 @@ import "./index.css";
 import {createBrowserRouter, RouterProvider} from "react-router-dom";
 import Homepage from "./page/Homepage.jsx";
 import MainLayout from "./Layouts/MainLayout.jsx";
-import AbautsPage from "./page/AbautsPage.jsx";
+import AboutPage from "./page/AboutPage.jsx";
 import PromocionesPage from "./page/PromocionesPage.jsx";
 import NotFoundPage from "./page/NotFoundPage.jsx";
 import Servicio from "./page/ServicioPage.jsx";
@@ -21,8 +21,8 @@ const router = createBrowserRouter([
         element:<Homepage/>,
       },
       {
-        path:"/Abaut",
-        element:<AbautsPage/>,
+        path:"/proceso",
+        element:<AboutPage/>,
       }, 
        {
       path:"/promociones",
