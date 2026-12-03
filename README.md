@@ -1,16 +1,47 @@
-# React + Vite
+# MAS Servicio Automotriz
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for MAS Servicio Automotriz, a car repair shop. It presents the shop's services, its service process, current promotions with customer reviews, and contact details. Appointments and inquiries go through WhatsApp.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React 19](https://react.dev) + [Vite](https://vite.dev)
+- [React Router](https://reactrouter.com) for client-side routing
+- [Tailwind CSS 4](https://tailwindcss.com) for styling
+- [lucide-react](https://lucide.dev) for icons
 
-## React Compiler
+## Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Route          | Page                                                        |
+| -------------- | ----------------------------------------------------------- |
+| `/`            | Home                                                        |
+| `/Servicio`    | Services                                                    |
+| `/promociones` | Promotions and customer reviews (stored in `localStorage`)  |
+| `/proceso`     | Step-by-step service process                                |
+| `/Contacto`    | Contact form (sends the inquiry via WhatsApp), hours, map   |
+| `*`            | 404 page                                                    |
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the development server         |
+| `npm run build`   | Build for production into `dist/`    |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint`    | Run ESLint                           |
+
+## Project structure
+
+```
+src/
+  Componente/   Shared components (Navbar, Footer)
+  Layouts/      Main layout with navbar and footer
+  page/         One component per route
+  assets/       Images
+```
