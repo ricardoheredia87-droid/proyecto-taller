@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { MessageSquarePlus, Star } from "lucide-react";
 
-export const Login = () => {
+export const PromocionesPage = () => {
   const [resenas, setResenas] = useState(() => {
     const guardadas = localStorage.getItem("resenas_taller");
     return guardadas ? JSON.parse(guardadas) : [];
@@ -151,4 +151,4 @@ export const Login = () => {
   );
 };
 
-export default Login;
+export default PromocionesPage;

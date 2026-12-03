@@ -6,7 +6,8 @@ import {createBrowserRouter, RouterProvider} from "react-router-dom";
 import Homepage from "./page/Homepage.jsx";
 import MainLayout from "./Layouts/MainLayout.jsx";
 import AbautsPage from "./page/AbautsPage.jsx";
-import {Login} from "./Componente/Login.jsx";
+import PromocionesPage from "./page/PromocionesPage.jsx";
+import NotFoundPage from "./page/NotFoundPage.jsx";
 import Servicio from "./page/ServicioPage.jsx";
 import Contacto from "./page/ContactoPage.jsx";
 
@@ -25,8 +26,8 @@ const router = createBrowserRouter([
         element:<AbautsPage/>,
       }, 
        {
-      path:"/Login",
-      element:<Login/>,
+      path:"/promociones",
+      element:<PromocionesPage/>,
     },
    {
       path:"/Servicio",
@@ -36,17 +37,12 @@ const router = createBrowserRouter([
       path:"/Contacto",
       element:<Contacto/>,
     },
-            
-     
-    
+    {
+      path:"*",
+      element:<NotFoundPage/>,
+    },
     ],
   },
-   
-  {
-    path:"*",
-    element: <div className="h-screen w-screen justify-center items-center bg-emerald-950 text-white font-2xl">Page not found</div>,
-  },
-
 ]);
 
 createRoot(document.getElementById('root')).render(
@@ -54,5 +50,5 @@ createRoot(document.getElementById('root')).render(
     <RouterProvider router={router} >
     <App/>
     </RouterProvider>
-   </StrictMode>,
+  </StrictMode>,
 );
