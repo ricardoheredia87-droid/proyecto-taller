@@ -12,7 +12,7 @@ export const AboutPage = () => {
   return (
     <section className="bg-slate-950 text-white py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
-        {/* Encabezado */}
+        
         <div className="text-center mb-16">
           <span className="text-blue-500 font-semibold text-xs sm:text-sm tracking-widest uppercase">
             Transparencia &amp; Paso a Paso
@@ -26,22 +26,16 @@ export const AboutPage = () => {
           </p>
         </div>
 
-        <div className="relative border-l-2 border-slate-800 ml-4 sm:ml-32 md:ml-40 space-y-10 my-12">
-          {/* Paso 1 */}
+        <div className="relative border-l-2 border-slate-800 ml-4 sm:ml-8 space-y-10 my-12">
+    
           <div className="relative pl-8 sm:pl-12 group">
             <div className="absolute -left-6 top-1.5 bg-slate-900 border-2 border-blue-500 p-2.5 rounded-full text-blue-500 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
               <ClipboardCheck className="w-7 h-7" />
             </div>
-            <span className="hidden sm:block absolute -left-32 top-3 text-xs font-extrabold uppercase tracking-widest text-gray-500 group-hover:text-blue-400 transition-colors">
-              Paso 01
-            </span>
             <div className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/10 hover:border-slate-700">
               <div className="flex items-center justify-between gap-4 mb-2">
                 <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
                   Ingreso del vehículo
-                </span>
-                <span className="text-2xl font-black text-slate-700/60 select-none">
-                  #01
                 </span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">
@@ -58,16 +52,10 @@ export const AboutPage = () => {
             <div className="absolute -left-6 top-1.5 bg-slate-900 border-2 border-blue-500 p-2.5 rounded-full text-blue-500 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
               <Search className="w-7 h-7" />
             </div>
-            <span className="hidden sm:block absolute -left-32 top-3 text-xs font-extrabold uppercase tracking-widest text-gray-500 group-hover:text-blue-400 transition-colors">
-              Paso 02
-            </span>
             <div className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/10 hover:border-slate-700">
               <div className="flex items-center justify-between gap-4 mb-2">
                 <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
                   Evaluación técnica
-                </span>
-                <span className="text-2xl font-black text-slate-700/60 select-none">
-                  #02
                 </span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">
@@ -84,16 +72,10 @@ export const AboutPage = () => {
             <div className="absolute -left-6 top-1.5 bg-slate-900 border-2 border-blue-500 p-2.5 rounded-full text-blue-500 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
               <Wrench className="w-7 h-7" />
             </div>
-            <span className="hidden sm:block absolute -left-32 top-3 text-xs font-extrabold uppercase tracking-widest text-gray-500 group-hover:text-blue-400 transition-colors">
-              Paso 03
-            </span>
             <div className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/10 hover:border-slate-700">
               <div className="flex items-center justify-between gap-4 mb-2">
                 <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
                   Manos a la obra
-                </span>
-                <span className="text-2xl font-black text-slate-700/60 select-none">
-                  #03
                 </span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">
@@ -110,16 +92,10 @@ export const AboutPage = () => {
             <div className="absolute -left-6 top-1.5 bg-slate-900 border-2 border-blue-500 p-2.5 rounded-full text-blue-500 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
               <ShieldCheck className="w-7 h-7" />
             </div>
-            <span className="hidden sm:block absolute -left-32 top-3 text-xs font-extrabold uppercase tracking-widest text-gray-500 group-hover:text-blue-400 transition-colors">
-              Paso 04
-            </span>
             <div className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/10 hover:border-slate-700">
               <div className="flex items-center justify-between gap-4 mb-2">
                 <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
                   Verificación de seguridad
-                </span>
-                <span className="text-2xl font-black text-slate-700/60 select-none">
-                  #04
                 </span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">
@@ -136,16 +112,10 @@ export const AboutPage = () => {
             <div className="absolute -left-6 top-1.5 bg-slate-900 border-2 border-blue-500 p-2.5 rounded-full text-blue-500 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
               <Car className="w-7 h-7" />
             </div>
-            <span className="hidden sm:block absolute -left-32 top-3 text-xs font-extrabold uppercase tracking-widest text-gray-500 group-hover:text-blue-400 transition-colors">
-              Paso 05
-            </span>
             <div className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/10 hover:border-slate-700">
               <div className="flex items-center justify-between gap-4 mb-2">
                 <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
                   Listo para la ruta
-                </span>
-                <span className="text-2xl font-black text-slate-700/60 select-none">
-                  #05
                 </span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">
